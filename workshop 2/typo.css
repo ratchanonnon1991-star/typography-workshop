@@ -1,0 +1,25 @@
+body {
+    background-color: rgb(246, 241, 241);
+}
+
+.oo {
+    width: 350px;
+    height: 150px;
+background-color: rgb(255, 255, 255);
+margin: auto;   
+padding: 5px;
+/* border: 1px solid black; */
+
+}
+
+.cc {
+    text-align: center;
+    font-size: 20px;
+font-weight: 900;}
+
+.xx{
+    font-size: small;
+    text-align: center;
+    color: grey;
+}
+

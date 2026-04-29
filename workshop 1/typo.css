@@ -1,0 +1,21 @@
+h4 {
+    color: blue;
+    line-height: 0;
+
+}
+
+.aa {
+    font-size: 10px;
+    color: grey;
+    /* font-weight: 400; */
+}
+
+.bb {
+    font-weight: lighter;
+    font-family: "Charm";
+}
+
+h1 {
+    font-family: "Playpen Sans Thai";
+    line-height: 1;
+}

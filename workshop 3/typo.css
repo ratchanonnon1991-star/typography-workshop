@@ -1,0 +1,36 @@
+.last {
+    width: 500px;
+    height: 250px;
+    border-radius: 9px;
+    padding-left: 25px;
+    border: 1px solid grey;
+    background-color: blue;
+    background-image: linear-gradient(90deg, rgb(4, 4, 91), rgb(83, 83, 238));
+    color: white;
+}
+
+.font {
+    font-size: 30px;
+    font-weight: bolder;
+    margin: 3px;
+    font-family: "Playpen Sans Thai";
+}
+
+.pp {
+    font-family: "Charm";
+    color: aquamarine;
+}
+
+.ppp {
+    text-decoration: underline;
+        cursor: pointer;
+        display: inline-block;
+}
+
+.top-font {
+display: inline-block;
+    margin-top: 10px;
+    color: rgb(184, 215, 255);
+    font-weight: bolder;
+    margin-bottom: 6px;
+}
